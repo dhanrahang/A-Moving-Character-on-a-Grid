@@ -1,7 +1,5 @@
 #include <iostream>
-#include <windows.h>
 #include <conio.h>
-#include <sstream>
 #include <vector>
 #include <cstdlib>
 #include <ctime>
